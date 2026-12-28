@@ -28,7 +28,6 @@ I'm a software engineer and founder. I take products from the first idea to laun
 
 - **[Swarm](https://github.com/ABE1617/Project-Swarm)**: a visual workflow engine. Wire Python nodes into graphs that run in parallel.
 - **[ShaderDrop](https://github.com/ABE1617/ShaderDrop)**: nine GLSL shaders as drop-in React components. [Preview them live](https://shaderdrop.zelipt.com).
-- **[Motion Graphics Kit](https://github.com/ABE1617/remotion-project)**: animated Remotion components for short-form video.
 
 <br />
 
