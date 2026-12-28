@@ -1,24 +1,10 @@
-<p>
-<a href="https://alilibaha.com">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.webp" />
-    <img src="assets/banner-animated.webp" alt="The ABE mark folds into a cube, bursts, and becomes a name: Alili Baha Eddine" width="100%" />
-  </picture>
-</a>
-</p>
+<p><a href="https://alilibaha.com"><img src="assets/banner-animated.webp" alt="The ABE mark folds into a cube, bursts, and becomes a name: Alili Baha Eddine" width="100%" /></a></p>
 
 I'm a software engineer and founder. I take products from the first idea to launch: interface, back end, payments, AI and real-time 3D. I learned engineering in real-time engines, where a slow frame is something everyone feels, and I hold everything I ship to that standard.
 
 **[alilibaha.com](https://alilibaha.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alili-mohamed-bahaeddine) &nbsp;·&nbsp; [Upwork, Top Rated](https://www.upwork.com/freelancers/alilibaha) &nbsp;·&nbsp; [Email](mailto:bahaeddine.alili@gmail.com)
 
-<p>
-<a href="https://github.com/ABE1617?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABE1617/ABE1617/output/contributions-light.svg" />
-    <img src="https://raw.githubusercontent.com/ABE1617/ABE1617/output/contributions-dark.svg" alt="My last year of GitHub contributions, drawn as a city of cubes" width="100%" />
-  </picture>
-</a>
-</p>
+<p><a href="https://github.com/ABE1617?tab=repositories"><img src="https://raw.githubusercontent.com/ABE1617/ABE1617/output/contributions.svg" alt="My last year of GitHub contributions, drawn as a city of cubes" width="100%" /></a></p>
 
 ## Selected work
 

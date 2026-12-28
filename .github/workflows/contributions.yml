@@ -24,8 +24,8 @@ jobs:
         run: |
           git fetch --depth 1 origin output
           git checkout -q -B output FETCH_HEAD
-          cp "$RUNNER_TEMP"/out/*.svg .
-          git add contributions-*.svg
+          cp "$RUNNER_TEMP/out/contributions.svg" .
+          git add contributions.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
