@@ -1,0 +1,33 @@
+name: Contribution city
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/**, .github/workflows/contributions.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/contributions.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/out"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish to the output branch
+        run: |
+          git fetch --depth 1 origin output
+          git checkout -q -B output FETCH_HEAD
+          cp "$RUNNER_TEMP"/out/*.svg .
+          git add contributions-*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Redraw contributions"
+          git push origin output

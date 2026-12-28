@@ -1,51 +1,38 @@
-<a href="https://alilibaha.com"><img src="assets/banner.webp" alt="Alili Baha Eddine. Ambitious products, engineered properly." width="100%" /></a>
+<a href="https://alilibaha.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.webp" />
+    <img src="assets/banner-animated.webp" alt="The ABE mark folds into a cube, bursts, and becomes a name: Alili Baha Eddine" width="100%" />
+  </picture>
+</a>
 
-I'm a software engineer and founder. I take products from the first idea to launch: interface, back end, payments, AI and real-time 3D.
-
-I learned engineering in real-time engines, where a slow frame is something everyone feels. I hold everything I ship to that standard.
+I'm a software engineer and founder. I take products from the first idea to launch: interface, back end, payments, AI and real-time 3D. I learned engineering in real-time engines, where a slow frame is something everyone feels, and I hold everything I ship to that standard.
 
 **[alilibaha.com](https://alilibaha.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alili-mohamed-bahaeddine) &nbsp;·&nbsp; [Upwork, Top Rated](https://www.upwork.com/freelancers/alilibaha) &nbsp;·&nbsp; [Email](mailto:bahaeddine.alili@gmail.com)
 
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABE1617/ABE1617/output/contributions-light.svg" />
+  <img src="https://raw.githubusercontent.com/ABE1617/ABE1617/output/contributions-dark.svg" alt="My last year of GitHub contributions, drawn as a city of cubes" width="100%" />
+</picture>
+
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://alilibaha.com/#s-entropy"><img src="assets/entropy.webp" alt="Entropy on desktop and mobile, diagnosing a drive motor fault" width="100%" /></a>
-      <p><b><a href="https://alilibaha.com/#s-entropy">Entropy</a></b><br />An AI copilot that tells maintenance technicians why a machine stopped, grounded in the plant's own manuals. Web, mobile, Quest 3 and ESP32 sensors on one back end.</p>
-      <p><sub>Next.js · FastAPI · pgvector · Flutter · Unity</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://flightorbit.app"><img src="assets/flightorbit.webp" alt="FlightOrbit, live aircraft on a 3D globe" width="100%" /></a>
-      <p><b><a href="https://flightorbit.app">FlightOrbit</a></b><br />Every aircraft in the sky, live on a globe in your browser. Over 10,000 flights on screen at once; pick one and fly along.</p>
-      <p><sub>Three.js · Next.js · TypeScript · ADS-B</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://cornerlens.com"><img src="assets/cornerlens.webp" alt="Cornerlens rank grid for a local business" width="100%" /></a>
-      <p><b><a href="https://cornerlens.com">Cornerlens</a></b><br />Google Maps ranks a shop differently on every corner of town. Cornerlens checks the corners and tells agencies what changed this week.</p>
-      <p><sub>React · Cloudflare Workers · Postgres · Stripe</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://flagfall.org"><img src="assets/flagfall.webp" alt="Flagfall, a 3D chess board lit by a window" width="100%" /></a>
-      <p><b><a href="https://flagfall.org">Flagfall</a></b><br />Real-time multiplayer chess with server-authoritative, lag-compensated clocks and reconnection that survives bad Wi-Fi.</p>
-      <p><sub>Durable Objects · WebSockets · React Three Fiber</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ABE1617/atlas370"><img src="assets/atlas-370.webp" alt="ATLAS 370, satellite arcs of flight MH370 on a globe" width="100%" /></a>
-      <p><b><a href="https://github.com/ABE1617/atlas370">ATLAS 370</a></b><br />A free 3D atlas of the public evidence on flight MH370: radar, satellite arcs, debris and search areas, each with its source.</p>
-      <p><sub>Unity 6 · C# · Python</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://alilibaha.com/#s-halden"><img src="assets/halden.webp" alt="Halden storefront and merchant admin" width="100%" /></a>
-      <p><b><a href="https://alilibaha.com/#s-halden">Halden</a></b><br />A concept store with a live-priced product customiser, and the full merchant admin behind it. Every price is checked again on the server.</p>
-      <p><sub>Next.js · Postgres · Stripe · Playwright</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://alilibaha.com/#s-entropy"><img src="assets/entropy.webp" alt="Entropy: an AI diagnostic copilot for industrial maintenance" width="49%" /></a>
+  <a href="https://flightorbit.app"><img src="assets/flightorbit.webp" alt="FlightOrbit: every aircraft in the sky, live on a 3D globe" width="49%" /></a>
+  <a href="https://cornerlens.com"><img src="assets/cornerlens.webp" alt="Cornerlens: local rank tracking, block by block" width="49%" /></a>
+  <a href="https://flagfall.org"><img src="assets/flagfall.webp" alt="Flagfall: real-time chess in 3D" width="49%" /></a>
+  <a href="https://github.com/ABE1617/atlas370"><img src="assets/atlas-370.webp" alt="ATLAS 370: the public evidence on flight MH370, in 3D" width="49%" /></a>
+  <a href="https://alilibaha.com/#s-halden"><img src="assets/halden.webp" alt="Halden: a store, a product customiser and the admin behind them" width="49%" /></a>
+</p>
+
+- **[Entropy](https://alilibaha.com/#s-entropy)**: tells technicians why a machine stopped, from the plant's own manuals. <sub>Next.js, FastAPI, pgvector, Flutter, Unity</sub>
+- **[FlightOrbit](https://flightorbit.app)**: over 10,000 live flights on one globe. Pick one and fly along. <sub>Three.js, Next.js, ADS-B</sub>
+- **[Cornerlens](https://cornerlens.com)**: maps where a shop ranks on every corner of town, and what changed. <sub>React, Cloudflare Workers, Postgres, Stripe</sub>
+- **[Flagfall](https://flagfall.org)**: multiplayer chess with lag-compensated clocks the server keeps honest. <sub>Durable Objects, WebSockets, React Three Fiber</sub>
+- **[ATLAS 370](https://github.com/ABE1617/atlas370)**: the public evidence on flight MH370 in 3D, each piece with its source. <sub>Unity 6, C#, Python</sub>
+- **[Halden](https://alilibaha.com/#s-halden)**: concept store with live-priced customising and a full merchant admin. <sub>Next.js, Postgres, Stripe, Playwright</sub>
 
 ## Open source
 
@@ -53,12 +40,6 @@ I learned engineering in real-time engines, where a slow frame is something ever
 - **[ShaderDrop](https://github.com/ABE1617/ShaderDrop)**: nine GLSL shaders as drop-in React components. [Preview them live](https://shaderdrop.zelipt.com).
 - **[Motion Graphics Kit](https://github.com/ABE1617/remotion-project)**: animated Remotion components for short-form video.
 
-## Tools I reach for
+<br />
 
-**Product** &nbsp; TypeScript, React, Next.js, Python, FastAPI, PostgreSQL, Cloudflare, Stripe<br />
-**3D and real time** &nbsp; Three.js, WebGL, GLSL, Unity, C#<br />
-**Mobile and systems** &nbsp; Flutter, Rust, ESP32
-
----
-
-Most of my work is in private repositories. If you have a hard problem, [send it over](mailto:bahaeddine.alili@gmail.com).
+Most of my work is in private repositories. If you have a hard problem, **[send it over](mailto:bahaeddine.alili@gmail.com)**.
