@@ -2,7 +2,7 @@
 
 I'm a software engineer and founder. I take products from the first idea to launch: interface, back end, payments, AI and real-time 3D. I learned engineering in real-time engines, where a slow frame is something everyone feels, and I hold everything I ship to that standard.
 
-**[alilibaha.com](https://alilibaha.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alili-mohamed-bahaeddine) &nbsp;·&nbsp; [Upwork, Top Rated](https://www.upwork.com/freelancers/alilibaha) &nbsp;·&nbsp; [Email](mailto:bahaeddine.alili@gmail.com)
+**[alilibaha.com](https://alilibaha.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alili-mohamed-bahaeddine) &nbsp;·&nbsp; [Email](mailto:bahaeddine.alili@gmail.com)
 
 <p><a href="https://github.com/ABE1617?tab=repositories"><img src="https://raw.githubusercontent.com/ABE1617/ABE1617/output/contributions.svg" alt="My last year of GitHub contributions, drawn as a city of cubes" width="100%" /></a></p>
 
